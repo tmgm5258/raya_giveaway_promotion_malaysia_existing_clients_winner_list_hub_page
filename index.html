@@ -256,7 +256,98 @@ video { width:100%; min-height:600px; border-radius:8px; display:block; backgrou
       </tbody>
     </table>
   </div>
+  <div class="video-actions">
+    <a href="#" onclick="downloadDrawResultsCSV(); return false;">&#11015; Download Draw Results (.csv)</a>
+  </div>
 </div>
+
+<script>
+function downloadDrawResultsCSV() {
+  var winners = {
+    'CHEE LEONG ONG':  { id: '213782', country: 'Malaysia', deposit: '9620.00', volume: '171.19', chances: 32 },
+    'SEIK CHIN CHAI':  { id: '616836', country: 'Malaysia', deposit: '1834.23', volume: '28.88', chances: 6 },
+    'Jin Wee Teo':     { id: '632550', country: 'Malaysia', deposit: '1000.00', volume: '26.01', chances: 3 },
+    'kok kiong soong': { id: '272488', country: 'Malaysia', deposit: '800.00',  volume: '53.83', chances: 2 }
+  };
+
+  var draws = [
+    [1,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [2,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [3,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [4,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [5,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [6,'CHEE LEONG ONG','Air Purifier','Xiaomi Smart Air Purifier 4 Lite'],
+    [7,'CHEE LEONG ONG','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold'],
+    [8,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [9,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [10,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [11,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [12,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [13,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [14,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [15,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [16,'CHEE LEONG ONG','Air Purifier','Xiaomi Smart Air Purifier 4 Lite'],
+    [17,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [18,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [19,'CHEE LEONG ONG','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold'],
+    [20,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [21,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [22,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [23,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [24,'CHEE LEONG ONG','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold'],
+    [25,'CHEE LEONG ONG','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold'],
+    [26,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [27,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [28,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [29,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [30,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [31,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [32,'CHEE LEONG ONG','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [33,'SEIK CHIN CHAI','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [34,'SEIK CHIN CHAI','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [35,'SEIK CHIN CHAI','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [36,'SEIK CHIN CHAI','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold'],
+    [37,'SEIK CHIN CHAI','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [38,'SEIK CHIN CHAI','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [39,'Jin Wee Teo','Air Purifier','Xiaomi Smart Air Purifier 4 Lite'],
+    [40,'Jin Wee Teo','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [41,'Jin Wee Teo','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [42,'kok kiong soong','Gift Box','Najwa Ramadhan Raya Gift Box 2026'],
+    [43,'kok kiong soong','Gold','999.9 Further Top - RAYA KETUPAT-1g Gold']
+  ];
+
+  var header = 'Draw #,Winner Name,User ID,Country,Net Deposit (USD),Trading Volume (Lots),Lucky Draw Chances,Reward Category,Reward Item,Fulfilment Status';
+  var rows = [header];
+
+  for (var i = 0; i < draws.length; i++) {
+    var d = draws[i];
+    var w = winners[d[1]];
+    rows.push([
+      d[0],
+      '"' + d[1] + '"',
+      w.id,
+      w.country,
+      w.deposit,
+      w.volume,
+      w.chances,
+      '"' + d[2] + '"',
+      '"' + d[3] + '"',
+      'Pending'
+    ].join(','));
+  }
+
+  var csv = '\uFEFF' + rows.join('\r\n');
+  var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = 'TMGM_2026_Raya_Giveaway_Malaysia_Existing_Clients_Draw_Results.csv';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+</script>
 
 <div class="section" id="winners">
   <div class="section-title"><span class="num">5</span> Winner Summary &amp; Prize Allocation</div>
