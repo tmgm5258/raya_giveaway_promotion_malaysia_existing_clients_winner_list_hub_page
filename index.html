@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TMGM 2026 Raya Giveaway Promotion &mdash; Malaysia Existing Clients &mdash; Campaign Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --dark-blue: #000B50; --mid-blue: #2C5FAD; --light-blue: #00B3EB; --bright-blue: #22FFFF;
+  --red: #DF1737; --green: #00D930; --gold: #D4A017; --gold-light: #FFF8E7;
+  --bg: #FAFBFC; --card: #FFFFFF; --border: #E2E8F0; --text: #0F172A; --text-secondary: #64748B; --text-muted: #94A3B8;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Plus Jakarta Sans',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+.container { max-width:1100px; margin:0 auto; padding:0 20px; }
+.header { background:var(--dark-blue); padding:28px 0; text-align:center; }
+.header img { height:50px; margin-bottom:12px; }
+.header h1 { color:#fff; font-size:24px; font-weight:800; letter-spacing:-0.5px; }
+.header h2 { color:var(--bright-blue); font-size:13px; font-weight:500; letter-spacing:2px; text-transform:uppercase; margin-top:4px; }
+.nav { background:#fff; border-bottom:1px solid var(--border); padding:12px 0; position:sticky; top:0; z-index:100; }
+.nav-inner { display:grid; grid-template-columns:repeat(8, 1fr); gap:6px; padding:0 20px; max-width:1100px; margin:0 auto; }
+.nav a { text-decoration:none; color:var(--text-secondary); font-size:12px; font-weight:600; padding:6px 14px; border-radius:6px; white-space:nowrap; transition:all 0.2s; text-align:center; }
+.nav a:hover { background:var(--dark-blue); color:#fff; }
+.section { margin:44px 0; padding-bottom:10px; }
+.section-title { font-size:18px; font-weight:800; color:var(--dark-blue); margin-bottom:4px; display:flex; align-items:center; gap:10px; }
+.section-title .num { background:#cc1042; color:#fff; width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:13px; flex-shrink:0; }
+.section-sub { font-size:13px; color:var(--text-secondary); margin-bottom:16px; margin-left:38px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:20px; margin-bottom:16px; }
+.stats-row { display:grid; grid-template-columns:repeat(auto-fit, minmax(140px,1fr)); gap:12px; margin-bottom:16px; }
+.stat-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; text-align:center; position:relative; cursor:default; }
+.stat-card .val { font-size:28px; font-weight:800; color:var(--dark-blue); }
+.stat-card .label { font-size:11px; color:var(--text-secondary); text-transform:uppercase; letter-spacing:0.5px; margin-top:2px; }
+.stat-card.gold { border-color:var(--gold); background:var(--gold-light); }
+.stat-card.gold .val { color:var(--gold); }
+.stat-card .tooltip { visibility:hidden; opacity:0; position:absolute; bottom:calc(100% + 8px); left:50%; transform:translateX(-50%); background:var(--dark-blue); color:#fff; padding:10px 14px; border-radius:8px; font-size:11px; font-weight:400; line-height:1.5; width:260px; text-align:left; z-index:10; transition:all 0.2s; pointer-events:none; box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+.stat-card .tooltip::after { content:''; position:absolute; top:100%; left:50%; transform:translateX(-50%); border:6px solid transparent; border-top-color:var(--dark-blue); }
+.stat-card:hover .tooltip { visibility:visible; opacity:1; }
+.links-row { display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; margin-top:12px; }
+.links-row a { display:flex; align-items:center; justify-content:center; gap:6px; padding:10px 16px; border-radius:8px; font-size:12px; font-weight:600; text-decoration:none; border:1px solid var(--border); color:var(--mid-blue); transition:all 0.2s; text-align:center; }
+.links-row a:hover { background:var(--dark-blue); color:#fff; border-color:var(--dark-blue); }
+table { width:100%; border-collapse:collapse; font-size:12px; min-width:900px; }
+th { background:var(--dark-blue); color:#fff; padding:10px 12px; text-align:left; font-weight:600; font-size:11px; text-transform:uppercase; letter-spacing:0.5px; white-space:nowrap; }
+td { padding:8px 12px; border-bottom:1px solid var(--border); white-space:nowrap; }
+tr:hover { background:#F8FAFC; }
+tr.eligible { background:#F0FFF4; }
+tr.eligible:hover { background:#E6FFED; }
+tr.ineligible { color:var(--text-muted); }
+.table-wrap { overflow-x:auto; border-radius:10px; border:1px solid var(--border); }
+.video-wrap { background:#F8FAFC; border:1px solid var(--border); border-radius:12px; padding:12px; }
+video { width:100%; min-height:600px; border-radius:8px; display:block; background:#000; object-fit:contain; }
+.video-actions { display:flex; justify-content:flex-end; margin-top:10px; }
+.video-actions a { display:inline-flex; align-items:center; gap:6px; padding:8px 18px; border-radius:8px; font-size:12px; font-weight:600; text-decoration:none; background:var(--dark-blue); color:#fff; transition:all 0.2s; }
+.video-actions a:hover { background:var(--mid-blue); }
+.winner-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(320px,1fr)); gap:12px; }
+.winner-card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; display:flex; align-items:center; gap:14px; }
+.winner-card .bars { font-size:24px; font-weight:800; color:var(--gold); min-width:40px; text-align:center; }
+.winner-card .bars small { display:block; font-size:9px; color:var(--text-muted); font-weight:500; }
+.winner-card .info { flex:1; }
+.winner-card .info .name { font-weight:700; font-size:14px; }
+.winner-card .info .detail { font-size:11px; color:var(--text-secondary); margin-top:2px; }
+.winner-card .status { padding:4px 10px; border-radius:20px; font-size:10px; font-weight:700; background:#FEF3C7; color:#92400E; }
+.check-item { display:flex; align-items:flex-start; gap:10px; padding:10px 0; border-bottom:1px solid var(--border); }
+.check-item:last-child { border-bottom:none; }
+.check-icon { width:22px; height:22px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; flex-shrink:0; margin-top:2px; }
+.check-icon.done { background:#D1FAE5; color:#065F46; }
+.check-icon.pending { background:#FEF3C7; color:#92400E; }
+.check-text { flex:1; }
+.check-text .clause { font-weight:700; font-size:13px; }
+.check-text .desc { font-size:12px; color:var(--text-secondary); }
+.insight-card { background:linear-gradient(135deg, #F0F9FF, #FFF8E7); border:1px solid var(--border); border-radius:10px; padding:16px; margin-bottom:10px; }
+.insight-card h4 { font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:4px; }
+.insight-card p { font-size:12px; color:var(--text-secondary); }
+.footer { text-align:center; padding:24px 20px; font-size:10px; color:var(--text-muted); line-height:1.6; border-top:1px solid var(--border); margin-top:30px; }
+@media (max-width:768px) { .links-row { grid-template-columns:repeat(2, 1fr); } }
+@media (max-width:600px) { .stats-row { grid-template-columns:1fr 1fr; } .winner-grid { grid-template-columns:1fr; } .nav a { font-size:11px; padding:5px 10px; } }
+@media (max-width:480px) { .links-row { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<div class="header">
+  <img src="https://raw.githubusercontent.com/tmgm5258/raya_giveaway_promotion_malaysia_new_clients_lucky_draw/f22fd4df21954ebed6c4b1ebfceb4e539f79e616/download%20(1).png" alt="TMGM">
+  <h1>2026 Raya Giveaway Promotion</h1>
+  <h2>Malaysia Existing Clients &mdash; Campaign Hub &mdash; Internal Reference</h2>
+</div>
+<div class="nav"><div class="nav-inner">
+  <a href="#overview">Overview</a><a href="#bo-data">BO Data</a><a href="#draw-video">Draw Video</a><a href="#draw-results">Draw Results</a><a href="#winners">Winners</a><a href="#analysis">Analysis</a><a href="#compliance">Compliance</a><a href="#calc-logic">Calc Logic</a>
+</div></div>
+<div class="container">
+
+<div class="section" id="overview">
+  <div class="section-title"><span class="num">1</span> Campaign Overview</div>
+  <div class="section-sub">Key campaign parameters and reference links</div>
+  <div class="stats-row">
+    <div class="stat-card"><div class="val">Mar 2026</div><div class="label">Campaign Period</div><div class="tooltip">01 March 2026 00:00:00 &ndash; 31 March 2026 23:59:59 MT4/MT5 Time. Open to existing TMGM clients with Malaysia residence only.</div></div>
+    <div class="stat-card"><div class="val">$300</div><div class="label">Min Net Deposit</div><div class="tooltip">New net deposit &ge;$300 USD required. Internal transfers excluded. Both deposit AND trading conditions must be met simultaneously (tandem requirement).</div></div>
+    <div class="stat-card"><div class="val">3 Lots</div><div class="label">Min Trading Vol</div><div class="tooltip">Forex &amp; Bullion = 1 lot. CFD indices, crude oil &amp; crypto = 1/10 lot. Shares excluded. Positions &ge;2 min only. Hedging excluded.</div></div>
+    <div class="stat-card gold"><div class="val">65</div><div class="label">Total Rewards</div><div class="tooltip">50&times; Najwa Ramadhan Raya Gift Box 2026, 10&times; 999.9 Further Top RAYA KETUPAT-1g Gold, 5&times; Xiaomi Smart Air Purifier 4 Lite. Random lucky draw from shared pool.</div></div>
+  </div>
+  <div class="card">
+    <p style="font-size:13px; margin-bottom:14px;"><strong>Mechanic:</strong><br>Every USD $300 net deposit + 3 standard lots traded = 1 lucky draw chance. Requirements are tandem (both must be met). Max 65 chances per client. Each draw randomly removes 1 item from a shared 65-item reward pool.</p>
+    <p style="font-size:13px; margin-bottom:14px;"><strong>Rewards (65 total):</strong><br>50&times; Najwa Ramadhan Raya Gift Box 2026 | 10&times; 999.9 Further Top RAYA KETUPAT-1g Gold | 5&times; Xiaomi Smart Air Purifier 4 Lite</p>
+    <p style="font-size:13px; margin-bottom:14px;"><strong>Period:</strong><br>01 March 2026 00:00:00 &ndash; 31 March 2026 23:59:59 (MT4/MT5 Time)</p>
+    <p style="font-size:13px; margin-bottom:14px;"><strong>Executive Summary:</strong><br>40 Malaysia-based existing clients registered for the promotion. Only 4 clients (10.0%) met both the deposit and trading requirements, generating a total of 43 lucky draw chances. All 43 draws were conducted from a shared 65-item reward pool. 4 unique winners received a total of 34 Gift Boxes, 6 Gold bars, and 3 Air Purifiers. 22 rewards remain unawarded. Total eligible deposits during the campaign period: $13,254.23 USD. All chance calculations verified against T&amp;C with 0 mismatches.</p>
+    <div class="links-row">
+      <a href="https://lnd.tmgm.com/en/rayapromo" target="_blank">&#127760; Landing Page</a>
+      <a href="https://bidholdinggroup.sharepoint.com/:b:/s/GlobalMarketingTMGM/IQA-WlyWHM63SJUryDAmwjOTAStUpF2C3AhTklzbFaVsJIo?e=GjmWGr" target="_blank">&#128196; T&amp;C (PDF)</a>
+      <a href="https://docs.google.com/spreadsheets/d/1vJUvHO2ZE-CgrGZfjL3FMzubdR9kY7oWL_4_uPKQemQ/edit?usp=sharing" target="_blank">&#128202; BO Raw Data</a>
+      <a href="https://thebidgroup.atlassian.net/servicedesk/customer/portal/60/OSD-2605" target="_blank">&#127915; Jira OSD-2605</a>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="bo-data">
+  <div class="section-title"><span class="num">2</span> Eligible Clients &amp; BO Data</div>
+  <div class="section-sub">Full client list from BO team (Jira OSD-2605) &mdash; green rows = eligible for draw</div>
+  <div class="stats-row">
+    <div class="stat-card"><div class="val">40</div><div class="label">Registered Clients</div><div class="tooltip">40 Malaysia-based existing TMGM clients registered for the promotion via the TMGM Portal during the promotion period. CPA/Affiliates excluded.</div></div>
+    <div class="stat-card"><div class="val">4</div><div class="label">Eligible (Chances &gt; 0)</div><div class="tooltip">Only 4 out of 40 registered clients met both the $300 net deposit AND 3 lots trading requirements to earn at least 1 lucky draw chance.</div></div>
+    <div class="stat-card"><div class="val">43</div><div class="label">Total Chances</div><div class="tooltip">43 lucky draw chances across 4 eligible clients. CHEE LEONG ONG holds 32 (74.4%), SEIK CHIN CHAI 6 (14.0%), Jin Wee Teo 3 (7.0%), kok kiong soong 2 (4.7%).</div></div>
+    <div class="stat-card"><div class="val">10.0%</div><div class="label">Eligibility Rate</div><div class="tooltip">4 eligible out of 40 registered = 10.0%. Main drop-off: clients deposited but did not trade, or traded but did not deposit enough.</div></div>
+  </div>
+  <div class="card" style="text-align:center;">
+    <p style="font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:16px; text-align:left;">Chance Distribution by Client (43 Total Chances)</p>
+    <div style="display:flex; align-items:center; justify-content:center; gap:40px; flex-wrap:wrap;">
+      <div style="position:relative; width:220px; height:220px;">
+        <div style="width:220px; height:220px; border-radius:50%; background:conic-gradient(#000B50 0.00% 74.42%, #2C5FAD 74.42% 88.37%, #00B3EB 88.37% 95.35%, #cc1042 95.35% 100.00%);"></div>
+        <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:120px; height:120px; border-radius:50%; background:var(--card); display:flex; align-items:center; justify-content:center; flex-direction:column;">
+          <div style="font-size:24px; font-weight:800; color:var(--dark-blue);">43</div>
+          <div style="font-size:10px; color:var(--text-muted); text-transform:uppercase;">Chances</div>
+        </div>
+      </div>
+      <div style="text-align:left; font-size:12px; line-height:2.2;">
+        <div><span style="display:inline-block; width:12px; height:12px; border-radius:3px; background:#000B50; margin-right:8px; vertical-align:middle;"></span>CHEE LEONG ONG &mdash; <strong>32</strong> (74.4%)</div>
+        <div><span style="display:inline-block; width:12px; height:12px; border-radius:3px; background:#2C5FAD; margin-right:8px; vertical-align:middle;"></span>SEIK CHIN CHAI &mdash; <strong>6</strong> (14.0%)</div>
+        <div><span style="display:inline-block; width:12px; height:12px; border-radius:3px; background:#00B3EB; margin-right:8px; vertical-align:middle;"></span>Jin Wee Teo &mdash; <strong>3</strong> (7.0%)</div>
+        <div><span style="display:inline-block; width:12px; height:12px; border-radius:3px; background:#cc1042; margin-right:8px; vertical-align:middle;"></span>kok kiong soong &mdash; <strong>2</strong> (4.7%)</div>
+      </div>
+    </div>
+    <p style="font-size:11px; color:var(--text-muted); margin-top:12px;">CHEE LEONG ONG holds 74.4% of all chances (32 out of 43)</p>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>User ID</th><th>Client Name</th><th>Net Deposit (USD)</th><th>floor(Dep&divide;300)</th><th>Trading Vol (Lots)</th><th>floor(Lots&divide;3)</th><th>Chances</th></tr></thead>
+      <tbody>
+        <tr class="eligible"><td>1</td><td>213782</td><td>CHEE LEONG ONG</td><td>$9,620.00</td><td>32</td><td>171.19</td><td>57</td><td><strong>32</strong></td></tr>
+        <tr class="ineligible"><td>2</td><td>809382</td><td>Li Zhe Khoo</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>3</td><td>720484</td><td>Loo Siang Tan</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>4</td><td>291889</td><td>Steffi Leong</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>5</td><td>556123</td><td>Rusnah Masni binti Abdul Rahman</td><td>$1,800.00</td><td>6</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>6</td><td>589957</td><td>Terence Vui Hing Chong</td><td>$5,700.00</td><td>19</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>7</td><td>597685</td><td>Thi Lanh Pham</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>8</td><td>876850</td><td>WEI YEAN LEAN</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>9</td><td>891226</td><td>Yun Sen Lee</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>10</td><td>458339</td><td>Wei Lam Goh</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>11</td><td>775165</td><td>KHAI SHENG CHYE</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>12</td><td>885619</td><td>Kai Wen Tan</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>13</td><td>776700</td><td>CARMEN FOO</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>14</td><td>831049</td><td>GUAN SENG TAN</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>15</td><td>557458</td><td>Siong Heng Tan</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>16</td><td>749653</td><td>Khang Jye Lee</td><td>$0.00</td><td>0</td><td>1.65</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>17</td><td>880966</td><td>cong xiang</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>18</td><td>266134</td><td>Guan Seng Tan</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>19</td><td>548651</td><td>Wai Kim Tan</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>20</td><td>814662</td><td>Jinn Yang Lee</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>21</td><td>619813</td><td>CHYUN KAI CHEN</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>22</td><td>463484</td><td>KIAN PANG SOON</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>23</td><td>874889</td><td>KIAN SHENG TAN</td><td>$786.77</td><td>2</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>24</td><td>517928</td><td>jeppson qing long lo</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>25</td><td>692919</td><td>MUN FOO LOKE</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>26</td><td>788136</td><td>STEFFI LEONG</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>27</td><td>501236</td><td>mun kit leow</td><td>$0.00</td><td>0</td><td>43.65</td><td>14</td><td>0</td></tr>
+        <tr class="ineligible"><td>28</td><td>825800</td><td>R&B ACCOMMODATION SOLUTION SDN. BHD.</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>29</td><td>382587</td><td>kah chuen sin</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>30</td><td>368459</td><td>Kian Yeap Low</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="eligible"><td>31</td><td>272488</td><td>kok kiong soong</td><td>$800.00</td><td>2</td><td>53.83</td><td>17</td><td><strong>2</strong></td></tr>
+        <tr class="ineligible"><td>32</td><td>475060</td><td>yong low chiew</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="eligible"><td>33</td><td>632550</td><td>Jin Wee Teo</td><td>$1,000.00</td><td>3</td><td>26.01</td><td>8</td><td><strong>3</strong></td></tr>
+        <tr class="ineligible"><td>34</td><td>456400</td><td>chun hung lai</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>35</td><td>374416</td><td>JOON FEI CHONG</td><td>$0.00</td><td>0</td><td>13.35</td><td>4</td><td>0</td></tr>
+        <tr class="ineligible"><td>36</td><td>660980</td><td>sieng ying hii</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="eligible"><td>37</td><td>616836</td><td>SEIK CHIN CHAI</td><td>$1,834.23</td><td>6</td><td>28.88</td><td>9</td><td><strong>6</strong></td></tr>
+        <tr class="ineligible"><td>38</td><td>227561</td><td>poh leong poh lee</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>39</td><td>890633</td><td>JIN FU YONG</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+        <tr class="ineligible"><td>40</td><td>510180</td><td>Narinderjeet Singh</td><td>$0.00</td><td>0</td><td>0.00</td><td>0</td><td>0</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:11px; color:var(--text-muted); margin-top:8px;">Note: Terence Vui Hing Chong deposited $5,700 but traded 0 lots. mun kit leow traded 43.65 lots but had $0 net deposit. Both failed the tandem requirement. BO data verified with <strong>0 mismatches</strong> against T&amp;C calculation logic.</p>
+</div>
+
+<div class="section" id="draw-video">
+  <div class="section-title"><span class="num">3</span> Lucky Draw Recording</div>
+  <div class="section-sub">Official draw conducted and screen-recorded per T&amp;C clause 5</div>
+  <div class="video-wrap">
+    <video controls preload="auto">
+      <source src="https://raw.githubusercontent.com/tmgm5258/raya_giveaway_promotion_malaysia_existing_clients_lucky_draw/1292670ba6f775788698f5dce836228e8278958c/raya_giveaway_promotion_malaysia_existing_clients_lucky_draw_video.webm" type="video/webm">
+      Your browser does not support the video tag.
+    </video>
+    <div class="video-actions">
+      <a href="https://raw.githubusercontent.com/tmgm5258/raya_giveaway_promotion_malaysia_existing_clients_lucky_draw/1292670ba6f775788698f5dce836228e8278958c/raya_giveaway_promotion_malaysia_existing_clients_lucky_draw_video.webm" download>&#11015; Download Video (.webm)</a>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="draw-results">
+  <div class="section-title"><span class="num">4</span> Draw Results &mdash; 43 Winning Draws</div>
+  <div class="section-sub">All 43 draws in chronological order as they appeared in the recorded draw (from shared 65-item reward pool)</div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Draw #</th><th>Pool Item</th><th>Reward</th><th>Winner Name</th><th>User ID</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Gift Box #39</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>2</td><td>Gift Box #8</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>3</td><td>Gift Box #42</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>4</td><td>Gift Box #14</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>5</td><td>Gift Box #4</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>6</td><td>Purifier #4</td><td>Xiaomi Smart Air Purifier 4 Lite</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>7</td><td>Gold #7</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>8</td><td>Gift Box #21</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>9</td><td>Gift Box #30</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>10</td><td>Gift Box #7</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>11</td><td>Gift Box #27</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>12</td><td>Gift Box #37</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>13</td><td>Gift Box #5</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>14</td><td>Gift Box #29</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>15</td><td>Gift Box #26</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>16</td><td>Purifier #5</td><td>Xiaomi Smart Air Purifier 4 Lite</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>17</td><td>Gift Box #28</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>18</td><td>Gift Box #6</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>19</td><td>Gold #8</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>20</td><td>Gift Box #40</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>21</td><td>Gift Box #33</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>22</td><td>Gift Box #19</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>23</td><td>Gift Box #2</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>24</td><td>Gold #4</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>25</td><td>Gold #10</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>26</td><td>Gift Box #41</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>27</td><td>Gift Box #31</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>28</td><td>Gift Box #49</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>29</td><td>Gift Box #15</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>30</td><td>Gift Box #13</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>31</td><td>Gift Box #45</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>32</td><td>Gift Box #34</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>CHEE LEONG ONG</td><td>213782</td></tr>
+        <tr><td>33</td><td>Gift Box #11</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>34</td><td>Gift Box #38</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>35</td><td>Gift Box #3</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>36</td><td>Gold #2</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>37</td><td>Gift Box #12</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>38</td><td>Gift Box #32</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>SEIK CHIN CHAI</td><td>616836</td></tr>
+        <tr><td>39</td><td>Purifier #3</td><td>Xiaomi Smart Air Purifier 4 Lite</td><td>Jin Wee Teo</td><td>632550</td></tr>
+        <tr><td>40</td><td>Gift Box #48</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>Jin Wee Teo</td><td>632550</td></tr>
+        <tr><td>41</td><td>Gift Box #44</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>Jin Wee Teo</td><td>632550</td></tr>
+        <tr><td>42</td><td>Gift Box #47</td><td>Najwa Ramadhan Raya Gift Box 2026</td><td>kok kiong soong</td><td>272488</td></tr>
+        <tr><td>43</td><td>Gold #5</td><td>999.9 Further Top &mdash; RAYA KETUPAT-1g Gold</td><td>kok kiong soong</td><td>272488</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="section" id="winners">
+  <div class="section-title"><span class="num">5</span> Winner Summary &amp; Prize Allocation</div>
+  <div class="section-sub">4 unique winners from 43 draws &mdash; 22 rewards remain unawarded</div>
+  <div class="stats-row">
+    <div class="stat-card"><div class="val">4</div><div class="label">Unique Winners</div><div class="tooltip">All 4 eligible clients won rewards. Since there are more rewards (65) than total chances (43), all eligible participants are guaranteed to win.</div></div>
+    <div class="stat-card"><div class="val">34</div><div class="label">Gift Boxes Won</div><div class="tooltip">34 out of 50 Najwa Ramadhan Raya Gift Box 2026 were awarded. 16 remain unawarded.</div></div>
+    <div class="stat-card gold"><div class="val">6</div><div class="label">Gold Bars Won</div><div class="tooltip">6 out of 10 RAYA KETUPAT-1g Gold bars were awarded. 4 remain unawarded.</div></div>
+    <div class="stat-card"><div class="val">3</div><div class="label">Air Purifiers Won</div><div class="tooltip">3 out of 5 Xiaomi Smart Air Purifier 4 Lite were awarded. 2 remain unawarded.</div></div>
+  </div>
+  <div class="card">
+    <p style="font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:16px;">Reward Allocation by Winner (43 Draws from 65-item Pool)</p>
+    <div style="display:flex; flex-direction:column; gap:10px;">
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="width:180px; font-size:12px; font-weight:600; text-align:right; flex-shrink:0;">CHEE LEONG ONG</div>
+        <div style="flex:1; background:#F1F5F9; border-radius:6px; height:32px; position:relative;">
+          <div style="width:74.4%; height:100%; background:linear-gradient(90deg, #D4A017, #E8B930); border-radius:6px; display:flex; align-items:center; padding-left:12px;">
+            <span style="font-size:12px; font-weight:800; color:#fff;">32 rewards (74.4%)</span>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="width:180px; font-size:12px; font-weight:600; text-align:right; flex-shrink:0;">SEIK CHIN CHAI</div>
+        <div style="flex:1; background:#F1F5F9; border-radius:6px; height:32px; position:relative;">
+          <div style="width:14.0%; height:100%; background:linear-gradient(90deg, #D4A017, #E8B930); border-radius:6px; display:flex; align-items:center; padding-left:12px;">
+            <span style="font-size:12px; font-weight:800; color:#fff;">6 rewards (14.0%)</span>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="width:180px; font-size:12px; font-weight:600; text-align:right; flex-shrink:0;">Jin Wee Teo</div>
+        <div style="flex:1; background:#F1F5F9; border-radius:6px; height:32px; position:relative;">
+          <div style="width:7.0%; height:100%; background:linear-gradient(90deg, #D4A017, #E8B930); border-radius:6px; display:flex; align-items:center; padding-left:12px;">
+            <span style="font-size:12px; font-weight:800; color:#fff;">3 rewards (7.0%)</span>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:12px;">
+        <div style="width:180px; font-size:12px; font-weight:600; text-align:right; flex-shrink:0;">kok kiong soong</div>
+        <div style="flex:1; background:#F1F5F9; border-radius:6px; height:32px; position:relative;">
+          <div style="width:4.7%; height:100%; background:linear-gradient(90deg, #D4A017, #E8B930); border-radius:6px; display:flex; align-items:center; padding-left:12px;">
+            <span style="font-size:12px; font-weight:800; color:#fff;">2 rewards (4.7%)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p style="font-size:11px; color:var(--text-muted); margin-top:12px;">CHEE LEONG ONG received 74.4% of all awarded rewards (32 out of 43). 22 rewards remain unawarded (16 Gift Box + 4 Gold + 2 Air Purifier).</p>
+  </div>
+  <div class="winner-grid">
+    <div class="winner-card">
+      <div class="bars">32<small>rewards</small></div>
+      <div class="info">
+        <div class="name">CHEE LEONG ONG</div>
+        <div class="detail">User ID: 213782 &middot; 32 Draw Chances</div>
+        <div class="detail">26&times; Gift Box, 4&times; Gold, 2&times; Air Purifier</div>
+      </div>
+      <div class="status">Pending</div>
+    </div>
+    <div class="winner-card">
+      <div class="bars">6<small>rewards</small></div>
+      <div class="info">
+        <div class="name">SEIK CHIN CHAI</div>
+        <div class="detail">User ID: 616836 &middot; 6 Draw Chances</div>
+        <div class="detail">5&times; Gift Box, 1&times; Gold</div>
+      </div>
+      <div class="status">Pending</div>
+    </div>
+    <div class="winner-card">
+      <div class="bars">3<small>rewards</small></div>
+      <div class="info">
+        <div class="name">Jin Wee Teo</div>
+        <div class="detail">User ID: 632550 &middot; 3 Draw Chances</div>
+        <div class="detail">2&times; Gift Box, 1&times; Air Purifier</div>
+      </div>
+      <div class="status">Pending</div>
+    </div>
+    <div class="winner-card">
+      <div class="bars">2<small>rewards</small></div>
+      <div class="info">
+        <div class="name">kok kiong soong</div>
+        <div class="detail">User ID: 272488 &middot; 2 Draw Chances</div>
+        <div class="detail">1&times; Gift Box, 1&times; Gold</div>
+      </div>
+      <div class="status">Pending</div>
+    </div>
+  </div>
+  <p style="font-size:11px; color:var(--text-muted); margin-top:12px;">Fulfilment Status: All currently &ldquo;Pending&rdquo;. Winners have 5 business days from announcement to provide delivery details per T&amp;C.</p>
+</div>
+
+<div class="section" id="analysis">
+  <div class="section-title"><span class="num">6</span> Campaign Analysis</div>
+  <div class="section-sub">Key insights from the campaign</div>
+  <div class="insight-card"><h4>&#128202; Participation &amp; Eligibility</h4><p>40 clients registered, but only 4 (10.0%) earned at least 1 lucky draw chance. 36 clients registered but failed to meet the tandem deposit + trading requirement. The biggest drop-off factor was <strong>zero trading activity</strong> despite deposits (e.g., Terence Vui Hing Chong deposited $5,700 but traded 0 lots) or <strong>zero deposits</strong> despite trading (e.g., mun kit leow traded 43.65 lots but had $0 net deposit).</p></div>
+  <div class="insight-card"><h4>&#127915; Chance Concentration</h4><p>43 total chances were held by 4 eligible clients. CHEE LEONG ONG alone held <strong>74.4% of all chances</strong> (32 out of 43) due to the highest combined deposit ($9,620) and trading volume (171.19 lots). The remaining 3 clients held only 25.6% combined.</p></div>
+  <div class="insight-card"><h4>&#127942; Reward Pool Utilisation</h4><p>43 out of 65 rewards were awarded (66.2% utilisation). 22 rewards remain unawarded: 16 Gift Boxes, 4 Gold bars, 2 Air Purifiers. This is because the campaign only generated 43 lucky draw chances against a 65-item reward pool.</p></div>
+  <div class="insight-card"><h4>&#128176; Total Campaign Deposits</h4><p>Eligible clients deposited a combined <strong>$13,254.23 USD</strong> in new net deposits during March 2026. The low eligibility rate (10.0%) suggests the tandem requirement was a significant barrier for most registered clients.</p></div>
+</div>
+
+<div class="section" id="compliance">
+  <div class="section-title"><span class="num">7</span> T&amp;C Compliance Checklist</div>
+  <div class="section-sub">End-to-end audit trail &mdash; every T&amp;C clause checked</div>
+  <div class="card">
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Promotion Period</div><div class="desc">01 Mar &ndash; 31 Mar 2026 (MT4/MT5 Time). Campaign ended on schedule.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Registration</div><div class="desc">All participants registered via &ldquo;Sign up Now&rdquo; button on the TMGM Portal Promotions page during the Promotion Period.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Malaysia Existing Clients Only</div><div class="desc">All 40 registered clients have Malaysia as country of residence. All confirmed as existing clients (at least one deposit prior to 1 March 2026) by BO team CRM configuration.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">CPA/Affiliates Excluded</div><div class="desc">BO team filtered out CPA and Affiliate accounts from the eligible list.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Tandem Requirement ($300 + 3 Lots)</div><div class="desc">Chances = min(floor(deposit/300), floor(lots/3)), capped at 65. BO data verified with 0 mismatches across all 40 clients.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">65-Item Reward Pool</div><div class="desc">50 Gift Boxes + 10 Gold + 5 Air Purifiers = 65 total. Each draw randomly removes 1 item. All 4 clients drew sequentially from the same shared pool.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Lot Calculation Rules</div><div class="desc">Forex &amp; Bullion = 1 lot; CFD indices/crude/crypto = 1/10 lot; Shares excluded; &ge;2 min hold; hedging excluded. Cents Account lots excluded.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Net Deposit Rules</div><div class="desc">Net deposit = Total Deposits &minus; Total Withdrawals. Internal transfers excluded. Applied correctly by BO team.</div></div></div>
+    <div class="check-item"><div class="check-icon done">&#10003;</div><div class="check-text"><div class="clause">Draw Recorded</div><div class="desc">Draw conducted using TMGM-branded randomiser tool. Screen recorded.</div></div></div>
+    <div class="check-item"><div class="check-icon pending">&#9744;</div><div class="check-text"><div class="clause">Announce Winners</div><div class="desc">Pending. Winners to be announced within 5 business days on landing page, social media, and via EDM/email.</div></div></div>
+    <div class="check-item"><div class="check-icon pending">&#9744;</div><div class="check-text"><div class="clause">Collect Delivery Info (5 Business Days)</div><div class="desc">Pending. Winners must respond with delivery details within 5 business days or forfeit prizes.</div></div></div>
+    <div class="check-item"><div class="check-icon pending">&#9744;</div><div class="check-text"><div class="clause">Prize Fulfilment</div><div class="desc">Pending. 34 Gift Boxes + 6 Gold bars + 3 Air Purifiers to be arranged and shipped to 4 winners.</div></div></div>
+  </div>
+</div>
+
+<div class="section" id="calc-logic">
+  <div class="section-title"><span class="num">8</span> Lucky Draw Chance Calculation Logic</div>
+  <div class="section-sub">How chances were calculated &mdash; based on T&amp;C</div>
+  
+  <div class="card" style="background:linear-gradient(135deg, #F0F9FF, #F8FAFC); border-color:var(--mid-blue);">
+    <p style="font-size:11px; color:var(--text-secondary); text-transform:uppercase; letter-spacing:1px; font-weight:700; margin-bottom:8px;">Core Formula</p>
+    <div style="background:var(--dark-blue); color:#fff; padding:16px 20px; border-radius:10px; font-family:monospace; font-size:15px; text-align:center; letter-spacing:0.5px;">
+      Chances = min( floor( Net Deposit &divide; $300 ) , floor( Trading Lots &divide; 3 ) ) , capped at 65
+    </div>
+    <p style="font-size:12px; color:var(--text-secondary); margin-top:10px; text-align:center;">
+      Both conditions must be met simultaneously &mdash; this is the <strong>tandem requirement</strong>. The lower of the two determines the chance count.
+    </p>
+  </div>
+
+  <div class="card">
+    <p style="font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:12px;">Worked Examples Using Actual Client Data</p>
+    <div class="table-wrap">
+      <table style="min-width:auto;">
+        <thead>
+          <tr><th>Client</th><th>User ID</th><th>Net Deposit</th><th>floor(Dep&divide;300)</th><th>Trading Lots</th><th>floor(Lots&divide;3)</th><th>Chances</th><th>Explanation</th></tr>
+        </thead>
+        <tbody>
+          <tr class="eligible"><td>CHEE LEONG ONG</td><td>213782</td><td>$9,620</td><td>32</td><td>171.19</td><td>57</td><td><strong>32</strong></td><td>min(32, 57) = 32 &mdash; deposit is the limiting factor</td></tr>
+          <tr class="eligible"><td>SEIK CHIN CHAI</td><td>616836</td><td>$1,834</td><td>6</td><td>28.88</td><td>9</td><td><strong>6</strong></td><td>min(6, 9) = 6 &mdash; deposit limits despite higher volume ratio</td></tr>
+          <tr class="eligible"><td>Jin Wee Teo</td><td>632550</td><td>$1,000</td><td>3</td><td>26.01</td><td>8</td><td><strong>3</strong></td><td>min(3, 8) = 3 &mdash; deposit is the limiting factor</td></tr>
+          <tr class="eligible"><td>kok kiong soong</td><td>272488</td><td>$800</td><td>2</td><td>53.83</td><td>17</td><td><strong>2</strong></td><td>min(2, 17) = 2 &mdash; deposit limits despite high volume</td></tr>
+          <tr class="ineligible"><td>Terence Vui Hing Chong</td><td>589957</td><td>$5,700</td><td>19</td><td>0.00</td><td>0</td><td><strong>0</strong></td><td>min(19, 0) = 0 &mdash; deposited $5,700 but never traded</td></tr>
+          <tr class="ineligible"><td>mun kit leow</td><td>501236</td><td>$0</td><td>0</td><td>43.65</td><td>14</td><td><strong>0</strong></td><td>min(0, 14) = 0 &mdash; heavy trading but $0 net deposit</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <p style="font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:10px;">Lot Conversion Rules</p>
+    <div class="table-wrap">
+      <table style="min-width:auto;">
+        <thead><tr><th>Instrument</th><th>Conversion</th></tr></thead>
+        <tbody>
+          <tr><td>Forex &amp; Bullion</td><td><strong>1 standard lot = 1 lot</strong></td></tr>
+          <tr><td>CFD Indices, Crude Oil, Crypto</td><td><strong>1 standard lot = 0.1 lot</strong></td></tr>
+          <tr><td>Shares</td><td><strong>Excluded entirely</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:11px; color:var(--text-muted); margin-top:8px;">
+      <strong>Additional rules:</strong> Only positions held &ge;2 minutes count. Hedging orders excluded. Only trades opened AND closed within promotion period count. Cents Account lots excluded (only deposits count).
+    </p>
+  </div>
+
+  <div class="card" style="border-left:3px solid var(--green);">
+    <p style="font-size:13px; font-weight:700; color:var(--dark-blue); margin-bottom:4px;">&#10003; Verification Result</p>
+    <p style="font-size:12px; color:var(--text-secondary);">
+      All 40 client rows from the BO team were independently verified against this formula. <strong>0 mismatches found.</strong> Every lucky draw chance allocation matches the T&amp;C calculation logic exactly.
+    </p>
+  </div>
+</div>
+
+</div>
+<div class="footer">
+  TMGM 2026 Raya Giveaway Promotion &mdash; Malaysia Existing Clients &mdash; Internal Campaign Hub<br>
+  Conducted under Trademax Global Limited (VFSC 40356).<br>
+  This document is for internal use only. Contains client PII &mdash; do not share externally.<br>
+  Jira Reference: OSD-2605 &middot; Generated April 2026
+</div>
+</body>
+</html>
